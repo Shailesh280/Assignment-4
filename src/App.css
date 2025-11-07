@@ -1,0 +1,101 @@
+body {
+  background: linear-gradient(135deg, #e7f4fc 0%, #bee0f7 100%);
+  min-height: 100vh;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+}
+
+/* Central container constraints */
+.central-content-container {
+  max-width: 780px; /* increased size */
+  width: 96%;
+  margin: 3rem auto 0 auto;
+  border-radius: 30px;
+  background: rgba(255,255,255,0.98);
+  box-shadow: 0 2px 32px rgba(44,62,80,0.11);
+  padding: 3rem 3rem 2.7rem;
+  min-height: 340px;
+  transition: box-shadow 0.2s;
+}
+
+@media (max-width: 1000px) {
+  .central-content-container {
+    max-width: 98vw;
+    padding: 1.7rem 2vw;
+  }
+}
+
+/* Minimal Nav Bar */
+.nav-center-wrapper {
+  display: flex;
+  justify-content: center;
+  margin: 2rem 0 2.8rem 0;
+}
+.minimal-nav-group {
+  display: flex;
+  align-items: center;
+  border-radius: 32px;
+  box-shadow: none;
+  background: transparent;
+}
+
+.minimal-link {
+  display: block;
+  color: #3392f9;
+  font-size: 1.13rem;
+  font-weight: 500;
+  background: none;
+  border: 2px solid #b4cff9;
+  border-right: none;
+  outline: none;
+  padding: 0.52rem 2.3rem 0.56rem 2.3rem;
+  text-decoration: none;
+  border-radius: 32px 0 0 32px;
+  background: transparent;
+  transition: background 0.18s, color 0.16s, font-weight 0.13s;
+}
+
+.minimal-link:last-child {
+  border-radius: 0 32px 32px 0;
+  border-right: 2px solid #b4cff9;
+}
+
+.minimal-link:not(:first-child):not(:last-child) {
+  border-radius: 0;
+}
+
+.minimal-link.active {
+  background: linear-gradient(92deg, #3392f9 20%, #934ff9 80%);
+  color: #fff !important;
+  font-weight: 800;
+  border: 2.7px solid #7f45c0;
+  z-index: 2;
+  box-shadow: 0 1.5px 13px rgba(93,75,249,0.13);
+  opacity: 1;
+}
+
+.minimal-link:not(.active) {
+  color: #3392f9 !important;
+  background: transparent;
+  border: 2px solid #b4cff9;
+  opacity: 1;
+}
+
+.minimal-link:hover, .minimal-link:focus {
+  color: #2270c1;
+  background: #f2f7ff;
+}
+
+/* Weather Card */
+.weather-card {
+  margin: 1.6rem auto 0 auto;
+  max-width: 490px;
+  border-radius: 22px;
+  box-shadow: 0 2px 34px rgba(98,127,214,0.09);
+  background: rgba(255,255,255,0.99);
+}
+
+/* Small utility fixes */
+button, input, select {
+  font-family: inherit;
+}
